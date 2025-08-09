@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+    font-family: Roboto,Helvetica,sans-serif;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+li{
+    list-style-type: none;
+}
+.card{
+    width: 400px;
+    min-height: 40px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 16px;
+    margin: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card:hover{
+    cursor: pointer;
+}
+
+.card.fake{
+    background: #eeeeee7a;
+    color: #eee;
+    border: 1px dashed #ccc;
+}
+.dragging:active{
+    opacity: 0.8;
+    cursor: grabbing;
+}
+.card.fake.can-drop {
+    background-color: #c8f7c5;
+    border-color: #1ab41f;
+    color: #4CAF50;
+}
